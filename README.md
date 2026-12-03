@@ -35,8 +35,8 @@ React + Vite + Lucide; estilos próprios. Google Fonts é opcional, com fontes l
 
 ## Site exclusivo da Erica
 
-A raiz `/` agora abre a página pública dedicada à Erica Xavier Albers, com identidade azul-marinho, off-white e vermelho, WhatsApp `+55 13 99688-4845`, Instagram `ericaxavieralbers` e chamadas específicas para compra e venda. O painel anterior permanece em `/admin`, sem aparecer no percurso público.
+A raiz `/` agora abre a página pública dedicada à Erica Xavier Albers, em uma coluna compacta com fundo preto, nome centralizado e cartões de links, WhatsApp `+55 13 99688-4845`, Instagram `ericaxavieralbers` e chamadas específicas para compra e venda. O painel anterior permanece em `/admin`, sem aparecer no percurso público.
 
-A fotografia enviada na conversa ainda não foi disponibilizada como arquivo no ambiente. Até sua inclusão, o site exibe uma composição gráfica com as iniciais, sem fotografia de terceiros. Para inserir a foto original, salve-a em `public/images/erica.jpg` e gere o build novamente, ou crie/publice no painel o perfil `erica-xavier-albers` com a foto. Esse perfil também permite acrescentar outros links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
+A fotografia enviada na conversa ainda não foi disponibilizada como arquivo no ambiente. Até sua inclusão, o site exibe uma apresentação tipográfica compacta, sem fotografia de terceiros. Para inserir a foto original, salve-a em `public/images/erica.jpg` e gere o build novamente, ou crie/publice no painel o perfil `erica-xavier-albers` com a foto. Esse perfil também permite acrescentar outros links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
 
-A ilustração arquitetônica é decorativa; não representa um imóvel anunciado. Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis e confirmar o retrato original.
+Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis e confirmar o retrato original.
