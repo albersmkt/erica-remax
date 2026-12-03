@@ -37,6 +37,6 @@ React + Vite + Lucide; estilos próprios. Google Fonts é opcional, com fontes l
 
 A raiz `/` agora abre a página pública dedicada à Erica Xavier Albers, em uma coluna compacta com fundo preto, nome centralizado e cartões de links, WhatsApp `+55 13 99688-4845`, Instagram `ericaxavieralbers` e chamadas específicas para compra e venda. O painel anterior permanece em `/admin`, sem aparecer no percurso público.
 
-A fotografia enviada na conversa ainda não foi disponibilizada como arquivo no ambiente. Até sua inclusão, o site exibe uma apresentação tipográfica compacta, sem fotografia de terceiros. Para inserir a foto original, salve-a em `public/images/erica.jpg` e gere o build novamente, ou crie/publice no painel o perfil `erica-xavier-albers` com a foto. Esse perfil também permite acrescentar outros links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
+As fotos originais estão em `public/images/erica-retrato.png` e `public/images/erica-chaves.png`. O retrato aparece no destaque principal e nos cartões; a foto com as chaves aparece no cartão de imóveis. O enquadramento e a transição para preto usam CSS, preservando os arquivos originais. O perfil publicado `erica-xavier-albers` permite acrescentar links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
 
-Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis e confirmar o retrato original.
+Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis .
