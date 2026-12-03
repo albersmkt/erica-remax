@@ -41,4 +41,4 @@ As fotos originais estão em `src/assets/erica-retrato.png` e `src/assets/erica-
 
 Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis .
 
-As fotos são importadas pelo Vite e incluídas no build com nomes versionados. Ao publicar, envie o conteúdo completo de `dist/`, incluindo `dist/assets/`. A assinatura RE/MAX no cabeçalho é tipográfica; não é um arquivo do logotipo oficial com balão.
+As fotos são importadas pelo Vite e incluídas no build com nomes versionados. Ao publicar, envie o conteúdo completo de `dist/`, incluindo `dist/assets/`. O cabeçalho usa o arquivo original `logotipo-novo-remax-branco.png`, com balão e proporções preservadas. Cada cartão usa uma foto diferente: entrada da casa, escritório e varanda.
