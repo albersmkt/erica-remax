@@ -1,0 +1,1 @@
+{"name":"elo-perfis","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","start":"node server.js","test":"node --test tests/*.test.js"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","lucide-react":"^0.468.0","qrcode":"^1.5.4"},"devDependencies":{"vite":"^6.1.0","@vitejs/plugin-react":"^4.3.4"}}
