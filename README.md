@@ -35,8 +35,10 @@ React + Vite + Lucide; estilos próprios. Google Fonts é opcional, com fontes l
 
 ## Site exclusivo da Erica
 
-A raiz `/` agora abre a página pública dedicada à Erica Xavier Albers, em uma coluna compacta com fundo preto, nome centralizado e cartões de links, WhatsApp `+55 13 99688-4845`, Instagram `ericaxavieralbers` e chamadas específicas para compra e venda. O painel anterior permanece em `/admin`, sem aparecer no percurso público.
+A raiz `/` agora abre a página pública dedicada à Erica Xavier Albers, em uma coluna compacta com azul, vermelho e branco, nome centralizado e cartões de links, WhatsApp `+55 13 99688-4845`, Instagram `ericaxavieralbers` e chamadas específicas para compra e venda. O painel anterior permanece em `/admin`, sem aparecer no percurso público.
 
-As fotos originais estão em `public/images/erica-retrato.png` e `public/images/erica-chaves.png`. O retrato aparece no destaque principal e nos cartões; a foto com as chaves aparece no cartão de imóveis. O enquadramento e a transição para preto usam CSS, preservando os arquivos originais. O perfil publicado `erica-xavier-albers` permite acrescentar links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
+As fotos originais estão em `src/assets/erica-retrato.png` e `src/assets/erica-chaves.png`. O retrato aparece no destaque principal e nos cartões; a foto com as chaves aparece no cartão de imóveis. O enquadramento e a transição para azul-marinho usam CSS, preservando os arquivos originais. O perfil publicado `erica-xavier-albers` permite acrescentar links à página inicial. Nome e contatos da página dedicada ficam em `src/Erica.jsx`.
 
 Nenhum imóvel, preço, depoimento ou número de CRECI foi inventado. Antes da publicação comercial, completar os dados profissionais aplicáveis .
+
+As fotos são importadas pelo Vite e incluídas no build com nomes versionados. Ao publicar, envie o conteúdo completo de `dist/`, incluindo `dist/assets/`. A assinatura RE/MAX no cabeçalho é tipográfica; não é um arquivo do logotipo oficial com balão.
